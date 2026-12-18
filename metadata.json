@@ -1,0 +1,6 @@
+{
+  "name": "RetailBrain AI",
+  "description": "AI-powered retail intelligence and data-quality workspace for small retailers, featuring dataset preparation, validation, weekly sales verification, and evidence-backed analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
